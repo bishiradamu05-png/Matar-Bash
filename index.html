@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ha">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#062c22">
+  <meta name="description" content="Matar Bash - Abokiyar hirarka, mai barkwanci da hikimar Hausa.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>MATAR BASH 👑</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">👑</div>
+      <div class="brand-copy"><strong>MATAR BASH</strong><small>Abokiyar Hirarka • Hausa AI</small></div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Settings" title="Settings">⚙</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="status-row"><span class="live-dot"></span><span id="statusText">A shirye nake mu yi hira</span></div>
+        <div class="avatar-stage" id="avatarStage" aria-label="Matar Bash animated avatar">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="avatar-glow"></div>
+          <div class="avatar">
+            <div class="hijab-back"></div>
+            <div class="face">
+              <div class="brow left"></div><div class="brow right"></div>
+              <div class="eye left"></div><div class="eye right"></div>
+              <div class="nose"></div><div class="smile"></div>
+            </div>
+            <div class="hijab-front"></div>
+          </div>
+          <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div>
+        </div>
+        <h1>Assalamu alaikum, Bash! 💚</h1>
+        <p class="hero-sub">Ni ce Matar Bash. Me za mu tattauna yau?</p>
+        <div class="mode-switch">
+          <button class="mode active" data-mode="normal">💬 Hira</button>
+          <button class="mode" data-mode="comedy">😂 Comedy Mode</button>
+        </div>
+      </section>
+
+      <section class="chat-card">
+        <div class="chat-head"><div><strong>Hirarmu</strong><small id="connectionLabel">Ana duba haɗi…</small></div><button class="text-btn" id="clearChat">Share hira</button></div>
+        <div class="messages" id="messages" aria-live="polite">
+          <div class="message assistant"><div class="bubble">Sannu Bash! 😍 Yaya kake yau? Ina sauraronka.</div><span class="time">Matar Bash</span></div>
+        </div>
+        <div class="typing hidden" id="typing"><i></i><i></i><i></i><span>Matar Bash tana tunani…</span></div>
+        <form id="chatForm" class="composer">
+          <button type="button" class="round-btn mic-btn" id="micBtn" aria-label="Yi magana">🎙</button>
+          <input id="messageInput" autocomplete="off" placeholder="Rubuta saƙonka a nan…" maxlength="2000">
+          <button type="submit" class="send-btn" aria-label="Aika">➤</button>
+        </form>
+        <div class="voice-controls">
+          <button id="voiceToggle" class="small-control active">🔊 Murya a kunne</button>
+          <span id="voiceHint">Taɓa microphone ka yi magana</span>
+        </div>
+      </section>
+
+      <section class="quick-prompts">
+        <p>Mu fara da ɗaya daga nan:</p>
+        <div class="prompt-list">
+          <button class="prompt" data-prompt="Ki bani barkwanci mai sa dariya sosai.">😂 Yi min dariya</button>
+          <button class="prompt" data-prompt="Ki bani karin magana ta Hausa tare da ma'anarta.">📚 Karin magana</button>
+          <button class="prompt" data-prompt="Mu yi hira kamar tsoffin abokai.">💚 Mu yi hira</button>
+        </div>
+      </section>
+    </main>
+    <footer>BUILT FOR BASH EDITOR <span>•</span> MATAR BASH 👑</footer>
+  </div>
+
+  <dialog id="settingsDialog">
+    <div class="dialog-head"><h2>Saituna & Sirri</h2><button class="icon-btn" id="closeSettings">✕</button></div>
+    <p class="setting-note">Ana ajiye tarihin hirarka a wannan browser ne kawai. Ba a aika shi zuwa server sai lokacin da ka tura saƙo.</p>
+    <label class="setting-row"><span>Yi magana da amsar Matar Bash</span><input type="checkbox" id="speechSetting" checked></label>
+    <label class="setting-row"><span>Sunanka (na zaɓi)</span><input id="nameSetting" class="name-input" placeholder="Bash"></label>
+    <button class="danger-btn" id="deleteData">Goge duk tarihin hira da sunan da aka ajiye</button>
+    <p class="setting-note">Voice yana amfani da fasahar browser. Samuwar Hausa voice da speech recognition ya danganta da wayarka da browser.</p>
+  </dialog>
+  <script src="/app.js"></script>
+</body>
+</html>
